@@ -1,0 +1,32 @@
+[
+  {
+    "id": "a3a2bae7-0c5e-488a-9d65-ea14d80bc785",
+    "timestamp": "2026-12-25T08:01:45.526612Z",
+    "action": "create",
+    "target_id": null,
+    "episode": {
+      "type": "Project Setup",
+      "summary": "Building a study planner named Cedar. Design specifies storing assignments as dated tasks and retaining completed tasks in history rather than deleting them. First version uses a local JSON file for storage; the planner is currently in the design phase and not yet built.",
+      "state": "Design phase, local JSON storage",
+      "change": null,
+      "outcome": null,
+      "learned_lesson": null,
+      "importance": 0.9,
+      "confidence": 1.0,
+      "tags": [
+        "study-planner",
+        "project",
+        "architecture",
+        "json-storage"
+      ],
+      "related": [],
+      "event_time": null,
+      "evidence": [
+        "user: I am building a study planner called Cedar. I decided to store assignments as dated tasks and keep completed tasks in the history instead of deleting them.",
+        "user: For the first version, I am using a local JSON file for tasks. I have not built the planner yet; this is the design I want to follow."
+      ],
+      "action": "create",
+      "target_id": null
+    }
+  }
+]
