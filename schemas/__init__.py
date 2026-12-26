@@ -1,1 +1,1 @@
-\"\"\"schemas project modules.\"\"\"
+"""schemas project modules."""

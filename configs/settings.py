@@ -20,7 +20,7 @@ class Settings(BaseSettings):
     cloudflare_temperature: float | None = None
     
     # pre-defined prompt paths
-    agent_prompt_path: Path = BASE_DIR / "prompts" / "agent.md"
+    general_agent_prompt_path: Path = BASE_DIR / "prompts" / "general-agent.md"
 
     # MCP server variable configurations
     zapier_url: str | None = None
